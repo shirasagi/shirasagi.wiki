@@ -7,5 +7,5 @@ SHIRASAGI by Vagrant, Ansible
 shirasagi_vagrant
 - https://github.com/gouf/shirasagi_vagrant
 
-EY Cloud Recipes
+EY Cloud Recipes (Engine Yard Cloud)
 - https://github.com/snkmr/ey-cloud-recipes
