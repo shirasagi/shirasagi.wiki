@@ -1,4 +1,4 @@
-## Welcome to the SHIRASAGI wiki!
+# SHIRASAGI Wiki
 
 SHIRASAGI by Vagrant, Ansible
 - https://github.com/hidakatsuya/shirasagi-ansible
