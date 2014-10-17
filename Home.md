@@ -1,6 +1,6 @@
 # SHIRASAGI Wiki
 
-SHIRASAGI by Vagrant, Ansible
+Provisioning and Management of SHIRASAGI using Ansible, Vagrant
 - https://github.com/hidakatsuya/shirasagi-ansible
 - https://vagrantcloud.com/hidakatsuya/boxes/shirasagi-centos65-x86_64
 
