@@ -10,12 +10,12 @@ shirasagiのソースコードは各コンテンツ、機能ごとにフォル�
 
 ロジックをmodel,view,controllerに追加します。
 
-* app/controllers/blog/agents/pages/page_controller.rb
-* app/controllers/blog/pages_controller.rb
 * app/models/blog/initializer.rb
 * app/models/blog/page.rb
 * app/views/blog/agents/pages/page/index.html.erb
 * app/views/blog/main/_navi.html.erb
+* app/controllers/blog/agents/pages/page_controller.rb
+* app/controllers/blog/pages_controller.rb
 
 更にconfigにlocalesとroutesを追加します。
 * config/locales/blog/ja.yml
