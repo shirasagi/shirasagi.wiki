@@ -8,8 +8,7 @@ shirasagiのソースコードは各コンテンツ、機能ごとにフォル�
 * config/locales/blog
 * config/routes/blog
 
-model,view,controllerを追加します。
-更にconfigにlocalesとroutesを追加します。
+以下、各ロジックを追加します。
 
 ## model
 * app/models/blog/initializer.rb
@@ -28,6 +27,6 @@ model,view,controllerを追加します。
 * config/routes/blog/routes.rb
 
 ここまでで、フォルダー配下にてモジュールからブログが選択可能になり、
-新規作成でブログページの作成がおこなえます。
+新規作成で新しい形式のページ作成がおこなえます。
 
 
