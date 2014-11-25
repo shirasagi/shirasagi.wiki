@@ -9,6 +9,7 @@ shirasagiのソースコードは各コンテンツ、機能ごとにフォル�
 * config/routes/blog
 
 model,view,controllerを追加します。
+更にconfigにlocalesとroutesを追加します。
 
 ## model
 * app/models/blog/initializer.rb
@@ -22,6 +23,6 @@ model,view,controllerを追加します。
 * app/controllers/blog/agents/pages/page_controller.rb
 * app/controllers/blog/pages_controller.rb
 
-更にconfigにlocalesとroutesを追加します。
+## config
 * config/locales/blog/ja.yml
 * config/routes/blog/routes.rb
