@@ -26,3 +26,8 @@ model,view,controllerを追加します。
 ## config
 * config/locales/blog/ja.yml
 * config/routes/blog/routes.rb
+
+ここまでで、フォルダー配下にてモジュールからブログが選択可能になり、
+新規作成でブログページの作成がおこなえます。
+
+
