@@ -8,7 +8,9 @@ shirasagiのソースコードは各コンテンツ、機能ごとにフォル�
 * config/locales/blog
 * config/routes/blog
 
-以下、各ロジックを追加します。
+以下、
+[各ロジック](https://github.com/itowtips/shirasagi/commit/157c0831722cbeeec1dfb988b0997905f8764124)
+を追加します。
 
 ## model
 * app/models/blog/initializer.rb
@@ -28,5 +30,4 @@ shirasagiのソースコードは各コンテンツ、機能ごとにフォル�
 
 ここまでで、フォルダー配下にてモジュールからブログが選択可能になり、
 新規作成で新しい形式のページ作成がおこなえます。
-
 
