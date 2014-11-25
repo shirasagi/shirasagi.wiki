@@ -9,7 +9,7 @@ shirasagiのソースコードは各コンテンツごとにフォルダ分け�
 * config/routes/blog
 
 以下、
-[各ロジック](https://github.com/itowtips/shirasagi/commit/157c0831722cbeeec1dfb988b0997905f8764124)
+[各ロジック](https://github.com/itowtips/shirasagi/commit/4ecb0112ea99408d1bccb39ecbbf644b839c893f)
 を追加します。
 
 ## model
