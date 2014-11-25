@@ -1,3 +1,5 @@
+* [開発用語集]
+(https://github.com/itowtips/shirasagi/wiki/%E9%96%8B%E7%99%BA%E7%94%A8%E8%AA%9E%E9%9B%86)
 * [開発サンプル集]
 (https://github.com/itowtips/shirasagi/wiki/%E9%96%8B%E7%99%BA%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E9%9B%86)
 * [ブログ形式ページの作成](https://github.com/itowtips/shirasagi/wiki/%E3%83%96%E3%83%AD%E3%82%B0%E5%BD%A2%E5%BC%8F%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E4%BD%9C%E6%88%90)
