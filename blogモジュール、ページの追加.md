@@ -7,7 +7,7 @@ shirasagiは各コンテンツごとにフォルダ分けされています。
 * config/locales/blog
 * config/routes/blog
 
-ページを追加するためのロジックをmodel,view,controllerに追加します。
+ロジックをmodel,view,controllerに追加します。
 
 * app/controllers/blog/agents/pages/page_controller.rb
 * app/controllers/blog/pages_controller.rb
