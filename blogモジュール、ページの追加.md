@@ -8,12 +8,17 @@ shirasagiのソースコードは各コンテンツ、機能ごとにフォル�
 * config/locales/blog
 * config/routes/blog
 
-ロジックをmodel,view,controllerに追加します。
+model,view,controllerを追加します。
 
+## model
 * app/models/blog/initializer.rb
 * app/models/blog/page.rb
+
+## view
 * app/views/blog/agents/pages/page/index.html.erb
 * app/views/blog/main/_navi.html.erb
+
+## controller
 * app/controllers/blog/agents/pages/page_controller.rb
 * app/controllers/blog/pages_controller.rb
 
