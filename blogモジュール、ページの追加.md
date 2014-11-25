@@ -1,4 +1,5 @@
-shirasagiは各コンテンツごとにフォルダ分けされています。
+shirasagiのソースコードは各コンテンツ、機能ごとにフォルダ分けされています。
+
 今回は新しくブログ用のページを作成するためblogモジュールをshirasagiに追加します。
 
 * app/controllers/blog
