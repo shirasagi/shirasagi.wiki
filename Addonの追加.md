@@ -5,4 +5,18 @@ Editorによる本文入力や、ファイルの添付が行える状態とな�
 
 この項目ではシンプルな天気と日付表示Addonを作成し、ページに追加します。
 
-作成中
+以下、
+[各ロジック](https://github.com/itowtips/shirasagi/commit/36b77824f4cac8707fd243438adbf7df3809e4f8)
+を追加します。
+
+## model
+* app/models/blog/addon.rb
+* app/models/blog/page.rb
+
+## view
+* app/views/blog/agents/addons/weather/_form.html.erb
+* app/views/blog/agents/addons/weather/_show.html.erb
+* app/views/blog/agents/addons/weather/view/index.html.erb
+
+## config
+* config/locales/blog/ja.yml
