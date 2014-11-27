@@ -69,7 +69,7 @@ end
 * [app/views/blog/agents/addons/weather/_form.html.erb]
 (https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/app/views/blog/agents/addons/weather/_form.html.erb)
 
-```ruby
+```erb
 <dl class="see mod-weather-mark">
   <dt><%= @model.t :weather %></dt>
   <dd><%= f.select :weather, @item.weather_options, include_blank: "" %></dd>
@@ -79,7 +79,7 @@ end
 * [app/views/blog/agents/addons/weather/_show.html.erb]
 (https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/app/views/blog/agents/addons/weather/_show.html.erb)
 
-```ruby
+```erb
 <dl class="see mod-event-body">
   <dt><%= @model.t :weather %></dt>
   <dd><%= t("blog.#{@item.weather}") if @item.weather.present? %></dd>
@@ -89,7 +89,7 @@ end
 * [app/views/blog/agents/addons/weather/view/index.html.erb]
 (https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/app/views/blog/agents/addons/weather/view/index.html.erb)
 
-```ruby
+```erb
 <p class="released">
   <time datetime="<%= @cur_page.date.to_date %>">
     <%= @cur_page.date.to_date %>
