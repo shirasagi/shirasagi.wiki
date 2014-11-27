@@ -57,14 +57,14 @@ end
 * [app/views/blog/agents/pages/page/index.html.erb]
 (https://github.com/itowtips/shirasagi/blob/4ecb0112ea99408d1bccb39ecbbf644b839c893f/app/views/blog/agents/pages/page/index.html.erb)
 
-```ruby
+```erb
 <%= render file: "cms/agents/pages/page/index" %>
 ```
 
 * [app/views/blog/main/_navi.html.erb]
 (https://github.com/itowtips/shirasagi/blob/4ecb0112ea99408d1bccb39ecbbf644b839c893f/app/views/blog/main/_navi.html.erb)
 
-```ruby
+```erb
 <%= node_navi do %>
 
 <nav class="sub-menu">
