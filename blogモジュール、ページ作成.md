@@ -8,9 +8,6 @@ shirasagiのソースコードは各コンテンツごとにフォルダ分け�
 * config/locales/blog
 * config/routes/blog
 
-<iframe>
-</iframe>
-
 以下、
 [各ロジック](https://github.com/itowtips/shirasagi/commit/4ecb0112ea99408d1bccb39ecbbf644b839c893f)
 を追加します。
