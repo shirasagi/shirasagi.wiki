@@ -10,13 +10,20 @@ Editorによる本文入力や、ファイルの添付が行える状態とな�
 を追加します。
 
 ## model
-* app/models/blog/addon.rb
-* app/models/blog/page.rb
+* [app/models/blog/addon.rb](https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/app/models/blog/addon.rb)
+* [app/models/blog/page.rb]
+(https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/app/models/blog/page.rb)
 
 ## view
-* app/views/blog/agents/addons/weather/_form.html.erb
-* app/views/blog/agents/addons/weather/_show.html.erb
-* app/views/blog/agents/addons/weather/view/index.html.erb
+* [app/views/blog/agents/addons/weather/_form.html.erb]
+(https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/app/views/blog/agents/addons/weather/_form.html.erb)
+
+* [app/views/blog/agents/addons/weather/_show.html.erb]
+(https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/app/views/blog/agents/addons/weather/_show.html.erb)
+
+* [app/views/blog/agents/addons/weather/view/index.html.erb]
+(https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/app/views/blog/agents/addons/weather/view/index.html.erb)
 
 ## config
-* config/locales/blog/ja.yml
+* [config/locales/blog/ja.yml]
+(https://github.com/itowtips/shirasagi/blob/36b77824f4cac8707fd243438adbf7df3809e4f8/config/locales/blog/ja.yml)
