@@ -1,4 +1,4 @@
-* [開発サンプル：ブログ形式ページ]
+* [開発サンプル：ブログページ]
 (https://github.com/itowtips/shirasagi/wiki/%E3%83%96%E3%83%AD%E3%82%B0%E5%BD%A2%E5%BC%8F%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E4%BD%9C%E6%88%90)
  1. [ブログ形式ページ作成](https://github.com/itowtips/shirasagi/wiki/blog%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%80%81%E3%83%9A%E3%83%BC%E3%82%B8%E4%BD%9C%E6%88%90)
  2. [天気入力フォーム作成]
