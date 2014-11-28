@@ -1,4 +1,4 @@
-[開発用語集]
+* [開発用語集]
 (https://github.com/itowtips/shirasagi/wiki/%E9%96%8B%E7%99%BA%E7%94%A8%E8%AA%9E%E9%9B%86)
 * [開発サンプル集]
 (https://github.com/itowtips/shirasagi/wiki/%E9%96%8B%E7%99%BA%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E9%9B%86)
