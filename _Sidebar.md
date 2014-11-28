@@ -4,6 +4,5 @@
  2. [天気入力フォーム作成]
 (https://github.com/itowtips/shirasagi/wiki/Addon%E3%81%AE%E8%BF%BD%E5%8A%A0)
  3. [一覧フォルダ－作成](https://github.com/itowtips/shirasagi/wiki/%E4%B8%80%E8%A6%A7%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC%E4%BD%9C%E6%88%90)
-
 * [開発用語集]
 (https://github.com/itowtips/shirasagi/wiki/%E9%96%8B%E7%99%BA%E7%94%A8%E8%AA%9E%E9%9B%86)
