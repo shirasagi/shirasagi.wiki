@@ -14,7 +14,7 @@ nginx -t
 /sbin/chkconfig nginx on
 ```
 
-### シラサギの設定
+### シラサギの設定を追加する
 ```
 vi /etc/nginx/conf.d/virtual.conf
 --
