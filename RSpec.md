@@ -30,6 +30,16 @@ describe Cms::User, dbscope: :example do
 end
 ```
 
+### ログ
+
+データベースを初期化すると、次のようなログを記録します。
+
+```
+clean database at #{inspect}
+```
+
+`inspect` の部分には、テストクラス名が入ります。
+
 ## 新規作成 spec
 
 今後、新規作成する spec では、`dbscope` オプションに `example` を指定してください。
