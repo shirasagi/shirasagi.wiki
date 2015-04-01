@@ -29,6 +29,22 @@ end
 参考:
 * https://github.com/shirasagi/shirasagi/blob/master/spec/features/workflow/routes_spec.rb#L31-59
 
+### Tips
+
+#### スクリーンショット
+
+`page.save_screenshot("filename.png")` でスクリーンショットが取れます。
+しかし、Mac でない場合、日本語が正しく表示されないので残念なスクリーンショットが取れます。
+そんな残念なスクリーンショットでも、デバッグには役立つこともあると思います。
+※実際に役立ちました。
+
+#### evaluate_script / execute_script
+
+evaluate_script や execute_script で、Java Script を実行できます。
+
+`puts page.evaluate_script("1 + 1")` や `page.execute_script("some_function();")` などと実行できます。
+
+evaluate_script と execute_script の違いは戻り値を返すかどうかです。evaluate_script は戻り値を返しますが、execute_script は返しません。
 
 ## dbscope オプション
 
