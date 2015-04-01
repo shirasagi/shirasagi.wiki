@@ -1,3 +1,35 @@
+## Java Script を使用した view のテスト
+
+### 準備
+
+SHIRASAGI では、[Poltergeist](https://github.com/teampoltergeist/poltergeist) を使用しています。
+Poltergeist を使用するには [PhantomJS](http://phantomjs.org/) 1.8.1 位上が必要です。
+PhantomJS は、Windows / Max / Linux 向けにバイナリがダウンロードできるので、バイナリをダウンロードしインストールします。
+
+CentOS 64bit で `phantomjs` コマンドを `/usr/local/bin/ へインストールする例:
+
+```bash
+$ cd /usr/local/src
+$ sudo wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2
+$ sudo tar jxvf phantomjs-1.9.7-linux-x86_64.tar.bz2
+$ cd phantomjs-1.9.7-linux-x86_64
+$ cp -p bin/phantomjs /usr/local/bin
+```
+
+### Java Script のテスト
+
+`js: true` をつけると、Poltergeist が有効になり、Java Script のテストが出来るようになります。
+
+```ruby
+describe "#new", js: true do
+  ...
+end
+```
+
+参考:
+* https://github.com/shirasagi/shirasagi/blob/master/spec/features/workflow/routes_spec.rb#L31-59
+
+
 ## dbscope オプション
 
 SHIRASAGI は RSpec を拡張しており、spec ファイルの先頭の `describe` に `dbscope` というオプションを指定できます。
