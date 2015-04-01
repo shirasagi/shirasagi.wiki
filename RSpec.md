@@ -36,6 +36,7 @@ end
 `page.save_screenshot("filename.png")` でスクリーンショットが取れます。
 しかし、Mac でない場合、日本語が正しく表示されないので残念なスクリーンショットが取れます。
 そんな残念なスクリーンショットでも、デバッグには役立つこともあると思います。
+
 ※実際に役立ちました。
 
 #### evaluate_script / execute_script
