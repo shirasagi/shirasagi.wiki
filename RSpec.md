@@ -16,7 +16,7 @@ $ cd phantomjs-1.9.7-linux-x86_64
 $ cp -p bin/phantomjs /usr/local/bin
 ```
 
-### Java Script のテスト
+### Java Script を使用した view のテスト
 
 `js: true` をつけると、Poltergeist が有効になり、Java Script のテストが出来るようになります。
 
@@ -39,7 +39,7 @@ end
 
 ※実際に役立ちました。
 
-#### evaluate_script / execute_script
+#### Java Script の実行
 
 evaluate_script や execute_script で、Java Script を実行できます。
 
