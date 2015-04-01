@@ -3,7 +3,7 @@
 ### 準備
 
 SHIRASAGI では、[Poltergeist](https://github.com/teampoltergeist/poltergeist) を使用しています。
-Poltergeist を使用するには [PhantomJS](http://phantomjs.org/) 1.8.1 位上が必要です。
+Poltergeist を使用するには [PhantomJS](http://phantomjs.org/) 1.8.1 以上が必要です。
 PhantomJS は、Windows / Max / Linux 向けにバイナリがダウンロードできるので、バイナリをダウンロードしインストールします。
 
 CentOS 64bit で `phantomjs` コマンドを `/usr/local/bin/ へインストールする例:
@@ -13,7 +13,7 @@ $ cd /usr/local/src
 $ sudo wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2
 $ sudo tar jxvf phantomjs-1.9.7-linux-x86_64.tar.bz2
 $ cd phantomjs-1.9.7-linux-x86_64
-$ cp -p bin/phantomjs /usr/local/bin
+$ sudo cp -p bin/phantomjs /usr/local/bin
 ```
 
 ### Java Script を使用した view のテスト
