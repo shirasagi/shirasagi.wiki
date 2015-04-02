@@ -11,7 +11,65 @@
 - 新しいセッションIDを引き継ぐ(nginx)
 - ログイン成功時のリダイレクトを無視する
 
+### Rubyサンプルプログラム
+
+```ruby
+require 'rest_client'
+require 'json'
+
+class Api
+  SITE_URL = "http://demo.ss-proj.org"
+  TOKEN_URL = "#{SITE_URL}/.mypage/auth_token.json"
+  LOGIN_URL = "#{SITE_URL}/.mypage/login"
+  DATA_URL = "#{SITE_URL}/.www/article1/pages.json"
+
+  def token
+    if @cookie
+      response = RestClient.get(TOKEN_URL, {cookies: @cookie})
+    else
+      response = RestClient.get(TOKEN_URL)
+    end
+    @token = response.headers[:x_csrf_token]
+    @cookie = response.cookies
+  end
+
+  def login(user, password)
+    params = { 'item[email]' => user, 'item[password]' => password }
+    headers = { cookies: @cookie, "X-CSRF-Token" => @token }
+    RestClient.post(LOGIN_URL, params, headers)
+  rescue RestClient::Found => e
+    @cookie = e.response.cookies
+  end
+
+  def articles
+    response = RestClient.get(DATA_URL, {cookies: @cookie})
+    @cookie = response.cookies
+    response.to_str
+  end
+
+  def create_article(page)
+    params = { 'item[name]' => page[:name], 'item[basename]' => page[:basename] }
+    headers = { cookies: @cookie, "X-CSRF-Token" => @token }
+    response = RestClient.post(DATA_URL, params, headers)
+    @cookie = response.cookies
+  end
+end
+
+secret = { user: "admin@example.jp", password: "pass" }
+
+api = Api.new
+api.token
+api.login(secret[:user], secret[:password])
+articles = JSON.parse(api.articles)
+puts "there is #{articles.length} article(s)."
+api.create_article(name: '記事タイトル', basename: "filename#{rand(0xffffffff).to_s(36)}")
+articles = JSON.parse(api.articles)
+puts "there is #{articles.length} article(s)."
 ```
+
+### PHPサンプルプログラム
+
+```php
 <style>
 body {
     margin: 20px;
@@ -45,6 +103,7 @@ $api->createArticle();
 class Api {
     
     protected $siteUrl  = "http://demo.ss-proj.org";
+    protected $authTokenUrl  = "http://demo.ss-proj.org/.mypage/auth_token";
     protected $loginUrl = "http://demo.ss-proj.org/.mypage/login";
     protected $dataUrl  = "http://demo.ss-proj.org/.demo/article1/pages.json";
     
@@ -52,12 +111,7 @@ class Api {
     protected $http_response_header = null;
     
     public function getToken() {
-        $res = $this->request($this->loginUrl);
-        $m = null;
-        if (!preg_match('/<input[^>]+name="authenticity_token"[^>]+value="(.*?)"/', $res, $m)) {
-            die('token error.');
-        }
-        return $this->token = $m[1];
+        return $this->token = $this->request($this->authTokenUrl);
     }
     
     public function login() {
