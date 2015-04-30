@@ -36,11 +36,6 @@ server {
         expires 1h;
         access_log off;
     }
-    location /assets-dev/ {
-        root /var/www/ss/public/;
-        access_log off;
-        try_files $uri $uri @app;
-    }
     location ~* \.(ico|css|js|gif|jpe?g|png)$ {
         expires 1h;
         access_log off;
