@@ -17,6 +17,7 @@ http://shirasagi.github.io/
 ##### その他
 - [[URL共有]]
 - [[RSpec]]
+- [[SS-Migrationについて]]
 
 ##### リリースノート
 - [[v0.7.0]]
