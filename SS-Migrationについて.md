@@ -48,6 +48,7 @@ SS::MigrationYYYYMMDDHHMMSS
 
 既存の `20150408081234_enable_member_state.rb` とそのテストを参考にすると良い．
 
+## リカバリ
 
 SS Migration のファイルを全て再実行するには `ss_migration` というコレクションを削除します。
 mongo シェルの場合
@@ -61,3 +62,11 @@ Rails Console の場合:
 ```
 SS::Migration.delete_all
 ```
+
+削除した後、
+
+```
+rake ss:migrate
+```
+
+を実行すると、SS Migartion が最初から実行されます。
