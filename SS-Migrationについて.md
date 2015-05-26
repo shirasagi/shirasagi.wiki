@@ -47,3 +47,17 @@ SS::MigrationYYYYMMDDHHMMSS
 クラスが読み込まれないため．
 
 既存の `20150408081234_enable_member_state.rb` とそのテストを参考にすると良い．
+
+
+SS Migration のファイルを全て再実行するには `ss_migration` というコレクションを削除します。
+mongo シェルの場合
+
+```
+db.ss_migrations.drop();
+```
+
+Rails Console の場合:
+
+```
+SS::Migration.delete_all
+```
