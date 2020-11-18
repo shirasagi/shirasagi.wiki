@@ -18,10 +18,10 @@ require 'rest_client'
 require 'json'
 
 class Api
-  SITE_URL = "http://demo.ss-proj.org"
+  SITE_URL = "https://demo.ss-proj.org"
   TOKEN_URL = "#{SITE_URL}/.mypage/auth_token.json"
   LOGIN_URL = "#{SITE_URL}/.mypage/login"
-  DATA_URL = "#{SITE_URL}/.www/article1/pages.json"
+  DATA_URL = "#{SITE_URL}/.s1/article146/pages.json"
 
   def token
     if @cookie
@@ -60,8 +60,11 @@ secret = { user: "admin@example.jp", password: "pass" }
 api = Api.new
 api.token
 api.login(secret[:user], secret[:password])
+
+api.token
 articles = JSON.parse(api.articles)
 puts "there is #{articles.length} article(s)."
+
 api.create_article(name: '記事タイトル', basename: "filename#{rand(0xffffffff).to_s(36)}")
 articles = JSON.parse(api.articles)
 puts "there is #{articles.length} article(s)."
@@ -98,14 +101,15 @@ $api = new Api();
 $api->getToken();
 $api->login();
 $api->getArticles();
+$api->getToken();
 $api->createArticle();
 
 class Api {
     
-    protected $siteUrl  = "http://demo.ss-proj.org";
-    protected $authTokenUrl  = "http://demo.ss-proj.org/.mypage/auth_token";
-    protected $loginUrl = "http://demo.ss-proj.org/.mypage/login";
-    protected $dataUrl  = "http://demo.ss-proj.org/.demo/article1/pages.json";
+    protected $siteUrl  = "https://demo.ss-proj.org";
+    protected $authTokenUrl  = "https://demo.ss-proj.org/.mypage/auth_token";
+    protected $loginUrl = "https://demo.ss-proj.org/.mypage/login";
+    protected $dataUrl  = "https://demo.ss-proj.org/.s1/article146/pages.json";
     
     protected $token = null;
     protected $http_response_header = null;
